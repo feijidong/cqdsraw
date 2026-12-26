@@ -1,0 +1,14 @@
+cqdsraw 1.0.0  |  Windows 10 / 11 x64
+
+解压后双击 cqdsraw.exe，或使用安装版。所有图像组件均随程序提供，无需联网或下载 RAW 扩展。
+
+• 把 RAW 照片或文件夹拖入队列，也可以按 Ctrl+O 添加照片，按 Ctrl+Shift+O 添加文件夹。
+• 右侧选择 JPG（默认 100%，可调 0–100%）或 16 位 PNG。默认在原目录内新建 cqdsraw 文件夹，可改名、选原目录或指定其他位置。
+• 按 Ctrl+E 导出全部。选择“导入后自动导出”时，只对新加入的照片自动执行转换。
+• 点击已导出的状态可在资源管理器中定位文件。“清空”只移除列表中的项目，再次导出会生成带编号的副本。
+• 原尺寸显影，sRGB。100% JPG 仍有损，PNG 无损保存显影结果。请保留 RAW。照片颜色和有效尺寸可能与相机直出不同。
+• 支持索尼 ARW、佳能 CR2/CR3、尼康 NEF、松下 RW2、富士 RAF、大疆 DNG 等。少数机型及特殊压缩方式可能无法处理。
+• 只读存储卡请选“其他位置”。失败后检查剩余空间和文件权限，可重试失败项目。
+
+LibRaw、libjpeg-turbo、zlib 与工具链的许可声明见 Licenses 文件夹。
+This software is based in part on the work of the Independent JPEG Group.

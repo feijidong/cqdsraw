@@ -1,0 +1,11 @@
+cqdsraw includes the following third-party software.
+
+LibRaw 0.22.3 (https://www.libraw.org/), Copyright 2008-2025 LibRaw LLC and contributors.
+Distributed under CDDL 1.0. See COPYRIGHT and LICENSE.CDDL. The complete corresponding
+unmodified source code is included in LibRaw-0.22.3.tar.gz.
+
+libjpeg-turbo 3.1.3 (https://libjpeg-turbo.org/). See LICENSE.md and README.ijg.
+This software is based in part on the work of the Independent JPEG Group.
+
+Windows builds use zlib 1.3.2 (https://zlib.net/), see LICENSE.
+Windows builds use the LLVM-MinGW runtime. See toolchain notices in Licenses.
